@@ -1,0 +1,20 @@
+{
+    "name": "UCC IT Portal",
+    "short_name": "UCC IT",
+    "start_url": "/",
+    "background_color": "#003366",
+    "theme_color": "#003366",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "/images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
